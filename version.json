@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "2.3.0",
-  "apkUrl": "https://github.com/mahfuj2404054-arch/kotha-keyboard-releases/releases/download/v2.3.0/KothaKeyboard-bn-en-v2.3.0.apk",
-  "changelogBn": "• ১,৮৯৮টি অফিসিয়াল Unicode 15.1 ইমোজি (৫৬টি থেকে বাড়িয়ে পূর্ণাঙ্গ কালেকশন!)\n• Gboard-স্টাইল ১০টি ক্যাটাগরি ট্যাব: সাম্প্রতিক, হাসি, মানুষ, প্রাণী, খাবার, ভ্রমণ, খেলা, বস্তু, চিহ্ন ও পতাকা (🇧🇩 সবার শুরুতে)\n• স্মুথ RecyclerView ৮-কলাম গ্রিড, ক্লিয়ার বাটনসহ বাংলা/English সার্চ ও Personal Memory লার্নিং\n• মাত্র ~৫৫ KB ডেটা (APK সাইজ প্রায় বাড়েনি) ও Gboard Material 3 UI অক্ষুণ্ণ",
-  "changelogEn": "• Full 1,898 official Unicode 15.1 emojis (upgraded from 56 starter emojis!)\n• Gboard-style 10-tab category bar: Recent, Smileys, People, Animals, Food, Travel, Activities, Objects, Symbols & Flags (🇧🇩 first)\n• Smooth RecyclerView 8-column grid, Bangla/English search with clear button & Personal Memory learning\n• Tiny ~55 KB asset footprint with full Gboard Material 3 UI intact"
+  "versionCode": 9,
+  "versionName": "2.3.1",
+  "apkUrl": "https://github.com/mahfuj2404054-arch/kotha-keyboard-releases/releases/download/v2.3.1/KothaKeyboard-bn-en-v2.3.1.apk",
+  "changelogBn": "• সর্বশেষ Unicode Emoji 18.0 সহ মোট ১,৯২৩টি ইমোজি! (Emoji 16.0, 17.0 ও 18.0 যোগ করা হয়েছে)\n• 🫩 (face with bags under eyes), 🫪, 🫫, 🫆, 🫍, 🫌, 🫜, 🫝, 🫹, 🫺 সহ সব নতুন ইমোজি ও Banglish সার্চ\n• Gboard Material 3 UI, ১০টি ক্যাটাগরি ট্যাব ও 🇧🇩 পতাকা সবার শুরুতে",
+  "changelogEn": "• Upgraded to latest Unicode Emoji 18.0 with 1,923 emojis! (Includes all Emoji 16.0, 17.0 & 18.0 additions)\n• Added 🫩 (face with bags under eyes), 🫪, 🫫, 🫆, 🫍, 🫌, 🫜, 🫝, 🫹, 🫺 & more with Banglish search\n• Gboard Material 3 UI, 10 category tabs & 🇧🇩 flag pinned first"
 }
