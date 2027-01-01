@@ -3,7 +3,7 @@
 This is a **release-only** repository for **Kotha Keyboard** APK builds and the in-app auto-update feed (`version.json`). No source code is hosted here.
 
 ## Latest Release
-- **Version:** `v2.2.1` (`versionCode 6`)
+- **Version:** `v2.2.2` (`versionCode 7`)
 - **Download:** [Releases Page](https://github.com/mahfuj2404054-arch/kotha-keyboard-releases/releases/latest)
 - **Engine:** 100% offline Bangla (`bn.tzf`) + English (`en-ru-uk.tzf`) + Auto Language ID (`tinylid.bin`) + Silero VAD + `tinypar`
 

@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "2.2.1",
-  "apkUrl": "https://github.com/mahfuj2404054-arch/kotha-keyboard-releases/releases/download/v2.2.1/KothaKeyboard-bn-en-v2.2.1.apk",
-  "changelogBn": "• Gboard স্ক্রিনশট অনুযায়ী পিক্সেল-টু-পিক্সেল মাপ ও কালার টিউনিং\n• কমপ্যাক্ট কি উচ্চতা (40.7dp) ও ৫.৮dp কর্নার রেডিয়াস\n• সব ৪ সারিতে নিখুঁত ১০.০ গ্রিড অ্যালাইনমেন্ট ও ১২px মার্জিন/গ্যাপ\n• Exact sampled ডার্ক থিম (#201F27 / #3A3941 / #444559), \"English\" স্পেসবার ও ভেক্টর One-Handed আইকন",
-  "changelogEn": "• Pixel-measured Gboard proportions & exact sampled Material 3 Dark colors\n• Compact key height (40.7dp) & crisp 5.8dp corner radius\n• Exact 10.0 column grid alignment across all 4 rows with 12px outer margin & gaps\n• Exact sampled dark palette (#201F27 / #3A3941 / #444559), \"English\" spacebar & vector One-Handed icon"
+  "versionCode": 7,
+  "versionName": "2.2.2",
+  "apkUrl": "https://github.com/mahfuj2404054-arch/kotha-keyboard-releases/releases/download/v2.2.2/KothaKeyboard-bn-en-v2.2.2.apk",
+  "changelogBn": "• ১০০% Gboard রেফারেন্স-ম্যাচড আইকন, ফন্ট ও মাপ (Shift, Backspace, 2-লাইনের Globe, Enter, Capsule Mic, 4-স্কয়ার Grid)\n• Circle-fit কর্নার রেডিয়াস (5.45dp) ও সঠিক বটম ইনসেট প্যাডিং\n• Enter পিল-এ এখন টেক্সট-এর বদলে Gboard-এর মতো crisp আইকন (Done ✓, Search, Go, Next, Send)\n• বেসলাইন-অ্যালাইনড গোল ডট (.), বাঁকা ছোট কমা (,), Regular 17.5sp সাজেশন স্ট্রিপ ও আউটলাইনড টুলবার আইকন",
+  "changelogEn": "• 100% reference-matched Gboard vector icons & sizing (Shift, Backspace, 2-latitude Globe, Enter, capsule Mic, tight 4-square Grid)\n• Circle-fit corner radius (5.45dp) & corrected bottom inset padding\n• Enter pill now renders crisp Gboard Material 3 icons for Done (✓), Search, Go, Next & Send\n• Baseline-aligned round dot (.), slanted compact comma (,), Regular 17.5sp suggestions & uniform outlined toolbar icons"
 }
