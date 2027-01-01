@@ -1,2 +1,23 @@
-# kotha-keyboard-releases
-Release-only APK distribution and update feed for Kotha Keyboard (offline Bangla &amp; English voice keyboard powered by tinyasr). No source code.
+# Kotha Keyboard (কথা কিবোর্ড) — Releases
+
+This is a **release-only** repository for **Kotha Keyboard** APK builds and the in-app auto-update feed (`version.json`). No source code is hosted here.
+
+## Latest Release
+- **Version:** `v2.1.0` (`versionCode 4`)
+- **Download:** [Releases Page](https://github.com/mahfuj2404054-arch/kotha-keyboard-releases/releases/latest)
+- **Engine:** 100% offline Bangla (`bn.tzf`) + English (`en-ru-uk.tzf`) + Auto Language ID (`tinylid.bin`) + Silero VAD + `tinypar`
+
+## Key Features
+- 100% offline Bangla & English voice typing with automatic language detection
+- **Personal Memory Engine** (words, bigram/trigram next-word predictions, repeated sentences, word→emoji links — auto-paused in password/OTP fields)
+- Voice commands, Bangla number & currency formatting, custom context biasing
+- Full bilingual UI (`বাংলা` / `English`) with instant live switcher
+- Gboard-style layouts: Bangla Native, Avro Phonetic with suggestions, English QWERTY, Auto Numpad
+- Multi-item Clipboard with Pin, Text Shortcuts, Swipe-to-Delete, One-Handed Mode, Searchable Emoji with recents
+- Automatic daily update notification + in-app APK download & install
+
+## How to Publish a Future Update
+1. Build a new APK with a higher `versionCode` (signed with the **same keystore**).
+2. Upload the APK to a new GitHub Release tag (e.g. `v2.2.0`).
+3. Update `version.json` (`versionCode`, `versionName`, `apkUrl`, `changelogBn`, `changelogEn`).
+Users will automatically receive a notification and update button inside the app!

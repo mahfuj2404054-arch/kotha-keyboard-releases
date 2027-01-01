@@ -1,0 +1,7 @@
+{
+  "versionCode": 4,
+  "versionName": "2.1.0",
+  "apkUrl": "https://github.com/mahfuj2404054-arch/kotha-keyboard-releases/releases/download/v2.1.0/KothaKeyboard-bn-en-v2.1.0.apk",
+  "changelogBn": "• অটো-আপডেট নোটিফিকেশন ও ইন-অ্যাপ APK ডাউনলোডার\n• Personal Memory Engine (শব্দ, পরবর্তী শব্দ, বাক্য ও ইমোজি মনে রাখা)\n• tinylid Auto Language Detection (বাংলা / English)\n• ভয়েস কমান্ড, বাংলা সংখ্যা ফরম্যাটিং ও কাস্টম Context Biasing\n• Multi-item Clipboard + Pin, Text Shortcuts, Swipe-to-Delete, One-Handed Mode ও Auto Numpad",
+  "changelogEn": "• Auto-update notifications & in-app APK downloader\n• Personal Memory Engine (words, next-word predictions, sentences & emojis)\n• tinylid Auto Language Detection (Bangla / English)\n• Voice commands, Bangla number formatting & custom Context Biasing\n• Multi-item Clipboard + Pin, Text Shortcuts, Swipe-to-Delete, One-Handed Mode & Auto Numpad"
+}
