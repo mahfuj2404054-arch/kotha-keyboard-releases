@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "2.2.0",
-  "apkUrl": "https://github.com/mahfuj2404054-arch/kotha-keyboard-releases/releases/download/v2.2.0/KothaKeyboard-bn-en-v2.2.0.apk",
-  "changelogBn": "• ১০০% Gboard Material 3 UI ডিজাইন (Dark ও Light থিম)\n• ৪৮dp একক টুলবার: ৪-স্কয়ার কুইক টুলস মেনু, ৩-কলাম সাজেশন স্ট্রিপ (| ডিভাইডারসহ) ও গোল মাইক বাটন\n• পিল-শেপ ?123 / ABC ও Enter বাটন, ভেক্টর Shift/Backspace/Globe/Enter আইকন ও ☺/, কম্বো কি\n• q–p এর কোণায় ১–০ ডিজিট, ফ্ল্যাট বর্ডারহীন কি (৪-সারি ডিফল্ট) ও ডার্ক/লাইট হাই-কন্ট্রাস্ট ভয়েস প্যানেল\n• আগের সব ফিচার অক্ষুণ্ণ: Personal Memory, tinylid অটো ভাষা শনাক্ত, ভয়েস কমান্ড, ক্লিপবোর্ড পিন ও অটো-আপডেট",
-  "changelogEn": "• 100% Gboard Material 3 UI redesign (Dark & Light palettes)\n• Single 48dp toolbar: 4-square Quick Tools menu, inline 3-column suggestion strip (with | dividers) & circular mic button\n• Full-pill ?123 / ABC & Enter keys, crisp vector Shift/Backspace/Globe/Enter icons & ☺/, combo key\n• Embedded 1–0 corner digits on q–p, flat borderless keys (4-row default) & high-contrast Voice Panel\n• All previous features intact: Personal Memory, tinylid Auto LID, voice commands, clipboard pin & auto-updates"
+  "versionCode": 6,
+  "versionName": "2.2.1",
+  "apkUrl": "https://github.com/mahfuj2404054-arch/kotha-keyboard-releases/releases/download/v2.2.1/KothaKeyboard-bn-en-v2.2.1.apk",
+  "changelogBn": "• Gboard স্ক্রিনশট অনুযায়ী পিক্সেল-টু-পিক্সেল মাপ ও কালার টিউনিং\n• কমপ্যাক্ট কি উচ্চতা (40.7dp) ও ৫.৮dp কর্নার রেডিয়াস\n• সব ৪ সারিতে নিখুঁত ১০.০ গ্রিড অ্যালাইনমেন্ট ও ১২px মার্জিন/গ্যাপ\n• Exact sampled ডার্ক থিম (#201F27 / #3A3941 / #444559), \"English\" স্পেসবার ও ভেক্টর One-Handed আইকন",
+  "changelogEn": "• Pixel-measured Gboard proportions & exact sampled Material 3 Dark colors\n• Compact key height (40.7dp) & crisp 5.8dp corner radius\n• Exact 10.0 column grid alignment across all 4 rows with 12px outer margin & gaps\n• Exact sampled dark palette (#201F27 / #3A3941 / #444559), \"English\" spacebar & vector One-Handed icon"
 }
