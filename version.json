@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "2.2.2",
-  "apkUrl": "https://github.com/mahfuj2404054-arch/kotha-keyboard-releases/releases/download/v2.2.2/KothaKeyboard-bn-en-v2.2.2.apk",
-  "changelogBn": "• ১০০% Gboard রেফারেন্স-ম্যাচড আইকন, ফন্ট ও মাপ (Shift, Backspace, 2-লাইনের Globe, Enter, Capsule Mic, 4-স্কয়ার Grid)\n• Circle-fit কর্নার রেডিয়াস (5.45dp) ও সঠিক বটম ইনসেট প্যাডিং\n• Enter পিল-এ এখন টেক্সট-এর বদলে Gboard-এর মতো crisp আইকন (Done ✓, Search, Go, Next, Send)\n• বেসলাইন-অ্যালাইনড গোল ডট (.), বাঁকা ছোট কমা (,), Regular 17.5sp সাজেশন স্ট্রিপ ও আউটলাইনড টুলবার আইকন",
-  "changelogEn": "• 100% reference-matched Gboard vector icons & sizing (Shift, Backspace, 2-latitude Globe, Enter, capsule Mic, tight 4-square Grid)\n• Circle-fit corner radius (5.45dp) & corrected bottom inset padding\n• Enter pill now renders crisp Gboard Material 3 icons for Done (✓), Search, Go, Next & Send\n• Baseline-aligned round dot (.), slanted compact comma (,), Regular 17.5sp suggestions & uniform outlined toolbar icons"
+  "versionCode": 8,
+  "versionName": "2.3.0",
+  "apkUrl": "https://github.com/mahfuj2404054-arch/kotha-keyboard-releases/releases/download/v2.3.0/KothaKeyboard-bn-en-v2.3.0.apk",
+  "changelogBn": "• ১,৮৯৮টি অফিসিয়াল Unicode 15.1 ইমোজি (৫৬টি থেকে বাড়িয়ে পূর্ণাঙ্গ কালেকশন!)\n• Gboard-স্টাইল ১০টি ক্যাটাগরি ট্যাব: সাম্প্রতিক, হাসি, মানুষ, প্রাণী, খাবার, ভ্রমণ, খেলা, বস্তু, চিহ্ন ও পতাকা (🇧🇩 সবার শুরুতে)\n• স্মুথ RecyclerView ৮-কলাম গ্রিড, ক্লিয়ার বাটনসহ বাংলা/English সার্চ ও Personal Memory লার্নিং\n• মাত্র ~৫৫ KB ডেটা (APK সাইজ প্রায় বাড়েনি) ও Gboard Material 3 UI অক্ষুণ্ণ",
+  "changelogEn": "• Full 1,898 official Unicode 15.1 emojis (upgraded from 56 starter emojis!)\n• Gboard-style 10-tab category bar: Recent, Smileys, People, Animals, Food, Travel, Activities, Objects, Symbols & Flags (🇧🇩 first)\n• Smooth RecyclerView 8-column grid, Bangla/English search with clear button & Personal Memory learning\n• Tiny ~55 KB asset footprint with full Gboard Material 3 UI intact"
 }
